@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blog - Mudanças Climáticas</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#eef6f1;
+color:#2c3e50;
+line-height:1.7;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(135deg,#1b5e20,#43a047);
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+header p{
+font-size:1.1rem;
+}
+
+/* BANNER */
+
+.banner-container{
+background:white;
+padding:20px;
+text-align:center;
+}
+
+.banner{
+width:100%;
+max-width:1100px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+/* MENU */
+
+nav{
+position:sticky;
+top:0;
+background:#2e7d32;
+display:flex;
+justify-content:center;
+gap:15px;
+padding:15px;
+flex-wrap:wrap;
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+padding:10px 18px;
+border-radius:10px;
+transition:.3s;
+}
+
+nav a:hover{
+background:#81c784;
+color:black;
+}
+
+/* CONTAINER */
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+padding:35px 0;
+}
+
+/* CARD */
+
+.card{
+background:white;
+border-radius:20px;
+padding:25px;
+margin-bottom:30px;
+box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.card h2{
+color:#2e7d32;
+margin-bottom:15px;
+border-left:6px solid #66bb6a;
+padding-left:10px;
+}
+
+/* POST */
+
+.post{
+margin-top:25px;
+padding:20px;
+border-radius:15px;
+background:#f8fff8;
+box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.post img{
+width:100%;
+max-width:700px;
+display:block;
+margin:15px auto;
+border-radius:15px;
+}
+
+.post h3{
+color:#1b5e20;
+margin-bottom:10px;
+}
+
+.like-box{
+display:flex;
+gap:10px;
+margin-top:20px;
+}
+
+.like-box button{
+padding:10px 16px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+.like-btn{
+background:#43a047;
+color:white;
+}
+
+.like-btn:hover{
+background:#2e7d32;
+}
+
+.dislike-btn{
+background:#e53935;
+color:white;
+}
+
+.dislike-btn:hover{
+background:#c62828;
+}
+
+/* FOOTER */
+
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:2.2rem;
+}
+
+nav{
+gap:8px;
+}
+
+nav a{
+padding:8px 12px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🌍 Mudanças Climáticas</h1>
+
+<p>
+Como as ações humanas estão transformando o planeta
+</p>
+
+</header>
+
+<div class="banner-container">
+
+<!-- COLOCAR A IMAGEM DO BANNER -->
+<img src="imagens/banner.png" class="banner">
+
+</div>
+
+<nav>
+
+<a href="#sobre">Sobre</a>
+<a href="#postagens">Postagens</a>
+<a href="#contato">Contato</a>
+
+</nav>
+
+<div class="container">
+
+<section class="card" id="sobre">
+
+<h2>Sobre</h2>
+
+<p>
+
+As mudanças climáticas representam um dos maiores desafios da atualidade.
+O aumento da temperatura global, o desmatamento, a emissão de gases de efeito estufa e a poluição afetam diretamente o equilíbrio da natureza.
+Este blog apresenta algumas informações importantes para conscientizar sobre esse tema e mostrar como pequenas atitudes podem fazer diferença.
+
+</p>
+
+</section>
+
+<section class="card" id="postagens">
+
+<h2>Postagens</h2><!-- POST 1 -->
+
+<div class="post">
+
+<h3>🌡️ O Aquecimento Global</h3>
+
+<img src="imagens/aquecimento global.png">
+
+<p>
+
+O aumento da temperatura média da Terra é provocado principalmente pela emissão de gases de efeito estufa. Esse fenômeno contribui para secas prolongadas, ondas de calor mais intensas e alterações no clima em diversas regiões do planeta.
+
+</p>
+
+<div class="like-box">
+
+<button class="like-btn" onclick="like('p1')">
+👍 Like (<span id="like-p1">0</span>)
+</button>
+
+<button class="dislike-btn" onclick="dislike('p1')">
+👎 Dislike (<span id="dislike-p1">0</span>)
+</button>
+
+</div>
+
+</div>
+
+<!-- POST 2 -->
+
+<div class="post">
+
+<h3>🌳 Desmatamento</h3>
+
+<img src="imagens/desmatamento.png">
+
+<p>
+
+As florestas desempenham um papel essencial no equilíbrio climático. O desmatamento reduz a biodiversidade, aumenta a emissão de carbono e compromete a qualidade do ar, além de afetar milhares de espécies animais e vegetais.
+
+</p>
+
+<div class="like-box">
+
+<button class="like-btn" onclick="like('p2')">
+👍 Like (<span id="like-p2">0</span>)
+</button>
+
+<button class="dislike-btn" onclick="dislike('p2')">
+👎 Dislike (<span id="dislike-p2">0</span>)
+</button>
+
+</div>
+
+</div>
+
+<!-- POST 3 -->
+
+<div class="post">
+
+<h3>🌊 Elevação do Nível do Mar</h3>
+
+<img src="imagens/Aumento do nível do mar.png">
+
+<p>
+
+O derretimento das geleiras e das calotas polares provoca o aumento do nível dos oceanos. Esse processo ameaça cidades costeiras, aumenta o risco de enchentes e pode deslocar milhões de pessoas nas próximas décadas.
+
+</p>
+
+<div class="like-box">
+
+<button class="like-btn" onclick="like('p3')">
+👍 Like (<span id="like-p3">0</span>)
+</button>
+
+<button class="dislike-btn" onclick="dislike('p3')">
+👎 Dislike (<span id="dislike-p3">0</span>)
+</button>
+
+</div>
+
+</div>
+
+<!-- POST 4 -->
+
+<div class="post">
+
+<h3>♻️ Como Podemos Ajudar</h3>
+
+<img src="Imagens/Sustentabilidade.png">
+
+<p>
+
+Pequenas atitudes fazem diferença. Economizar água, reciclar materiais, plantar árvores, utilizar meios de transporte sustentáveis e reduzir o desperdício são formas de contribuir para a preservação do meio ambiente.
+
+</p>
+
+<div class="like-box">
+
+<button class="like-btn" onclick="like('p4')">
+👍 Like (<span id="like-p4">0</span>)
+</button>
+
+<button class="dislike-btn" onclick="dislike('p4')">
+👎 Dislike (<span id="dislike-p4">0</span>)
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card" id="contato">
+
+<h2>Contato</h2>
+
+<p>
+
+Este blog foi desenvolvido com o objetivo de conscientizar sobre as mudanças climáticas e incentivar atitudes sustentáveis no dia a dia.
+
+</p>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>© 2026 - Blog Mudanças Climáticas</p>
+
+<p><strong>Autor: Enzo Borges</strong></p>
+
+</footer>
+
+<script>
+
+let data = {};
+
+function init(id){
+    if(!data[id]){
+        data[id]={
+            like:0,
+            dislike:0,
+            status:null
+        };
+    }
+}
+
+function like(id){
+
+    init(id);
+
+    // Remove o like se clicar novamente
+    if(data[id].status==="like"){
+        data[id].like--;
+        data[id].status=null;
+        update(id);
+        return;
+    }
+
+    // Troca dislike por like
+    if(data[id].status==="dislike"){
+        data[id].dislike--;
+    }
+
+    data[id].like++;
+    data[id].status="like";
+
+    update(id);
+
+}
+
+function dislike(id){
+
+    init(id);
+
+    // Remove o dislike se clicar novamente
+    if(data[id].status==="dislike"){
+        data[id].dislike--;
+        data[id].status=null;
+        update(id);
+        return;
+    }
+
+    // Troca like por dislike
+    if(data[id].status==="like"){
+        data[id].like--;
+    }
+
+    data[id].dislike++;
+    data[id].status="dislike";
+
+    update(id);
+
+}
+
+function update(id){
+
+    document.getElementById("like-"+id).innerText=data[id].like;
+    document.getElementById("dislike-"+id).innerText=data[id].dislike;
+
+}
+
+</script>
+
+</body>
+</html>
